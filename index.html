@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaid Malik | TikTok Creator Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <span class="badge"><i class="fa-brands fa-tiktok"></i> Official Hub</span>
+      <button id="installBtn" class="install-btn">
+        <i class="fa-solid fa-download"></i> Install App
+      </button>
+    </div>
+
+    <!-- Profile Header with Picture Upload -->
+    <header class="profile-header">
+      <div class="avatar-wrapper" id="avatarWrapper" title="Tap to change photo">
+        <img id="profileImg" src="https://ui-avatars.com/api/?name=Zaid+Malik&background=161622&color=00f2fe&size=200" alt="Zaid Malik" />
+        <label for="photoInput" class="camera-badge">
+          <i class="fa-solid fa-camera"></i>
+        </label>
+        <input type="file" id="photoInput" accept="image/*" hidden />
+      </div>
+      <h1>Zaid Malik</h1>
+      <p class="subtitle">Follow all 3 official TikTok accounts in one tap</p>
+    </header>
+
+    <!-- 3 TikTok Accounts List -->
+    <main class="accounts-list">
+      <!-- Account 1 -->
+      <div class="account-card">
+        <div class="account-info">
+          <div class="account-icon"><i class="fa-brands fa-tiktok"></i></div>
+          <div>
+            <h2>@zaid.286</h2>
+            <span>Main Account</span>
+          </div>
+        </div>
+        <div class="account-actions">
+          <button class="copy-btn" data-username="@zaid.286" title="Copy ID">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+          <a href="https://www.tiktok.com/@zaid.286" target="_blank" rel="noopener noreferrer" class="follow-btn">
+            Follow
+          </a>
+        </div>
+      </div>
+
+      <!-- Account 2 -->
+      <div class="account-card">
+        <div class="account-info">
+          <div class="account-icon"><i class="fa-brands fa-tiktok"></i></div>
+          <div>
+            <h2>@zaid.malik300</h2>
+            <span>Second Account</span>
+          </div>
+        </div>
+        <div class="account-actions">
+          <button class="copy-btn" data-username="@zaid.malik300" title="Copy ID">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+          <a href="https://www.tiktok.com/@zaid.malik300" target="_blank" rel="noopener noreferrer" class="follow-btn">
+            Follow
+          </a>
+        </div>
+      </div>
+
+      <!-- Account 3 -->
+      <div class="account-card">
+        <div class="account-info">
+          <div class="account-icon"><i class="fa-brands fa-tiktok"></i></div>
+          <div>
+            <h2>@malik.80908</h2>
+            <span>Third Account</span>
+          </div>
+        </div>
+        <div class="account-actions">
+          <button class="copy-btn" data-username="@malik.80908" title="Copy ID">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+          <a href="https://www.tiktok.com/@malik.80908" target="_blank" rel="noopener noreferrer" class="follow-btn">
+            Follow
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Share Button -->
+    <footer class="footer">
+      <button id="shareBtn" class="share-btn">
+        <i class="fa-solid fa-share-nodes"></i> Share Profile Hub
+      </button>
+    </footer>
+  </div>
+
+  <!-- Install App Modal -->
+  <div id="installModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">×</button>
+      <h3>Install on Your Phone</h3>
+      <p>
